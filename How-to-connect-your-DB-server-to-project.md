@@ -1,4 +1,4 @@
-1. Убедитесь что у нас установлен Sql Server Express 2019 и к ней можно подключиться.
+1. Убедитесь что у вас установлен Sql Server Express 2019 и к ней можно подключиться.
 2. В appsettings.Development.json в поле FilmFinityMSSQL меняем название сервера на тот что стоит у вас.
 ![screenshot](https://i.imgur.com/IbMst4d.jpg)
 3. Открываем Package Menager Console, выбираем проект Entities и вводим "Update-Database".
