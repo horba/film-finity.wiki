@@ -9,7 +9,7 @@ We use UI components library **Element UI** - [link to documentation](https://el
 We use **VueI18n** - vue version of i18n library for localization and translations - [link to documentation](https://kazupon.github.io/vue-i18n/introduction.html)
 
 ### HTTP client library 
-We use http promised client axios
+We use http promised client **axios**
 You can see documentation by [this link](https://github.com/axios/axios)
 
 
