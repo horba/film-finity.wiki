@@ -10,7 +10,7 @@ The development process uses the GIT and the following approach for branches nam
 
 * **Refactoring** uses name **refactoring/NNNN** in the same way as bugfixes. 
 
-The development cycle should go from issue creating, creating branch with correct name. After end of development, the source code should be pushed to the remote server under the same name, as the local branch, the pull request should be created to dev branch. After merge to develop branch should be deleted and related issue should be moved to "closed" state.
+The development cycle should go from issue creating, creating branch with correct name. After end of development, the source code should be pushed to the remote server under the same name, as the local branch, the pull request should be created to dev branch. After merge to develop branch should be deleted and related issue should be moved to "in test" column. after demo related issues should be closed, for buf we create new issues
 
 ### **Commit message (to version control system)**
 
