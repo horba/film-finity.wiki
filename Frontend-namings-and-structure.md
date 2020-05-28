@@ -58,3 +58,11 @@ About Components Namings (Tags)
 * name property of view (future tag of component) - in kebab-case - so `<celebrities-view/>`
 * name property of layout (future tag of component) - in kebab-case - so `<menu-layout/>`
 * name of properties for component, layout, etc - in lower camelCase - so `<ff-film-card isHorisontal/>`
+
+## Routes names
+
+### frontend
+in kebab - `/celebrities-list`
+
+### API
+in lower camelCase - `api/userSettings`
