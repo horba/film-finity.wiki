@@ -61,7 +61,7 @@ About Components Namings (Tags)
 
 ## Routes names
 
-### frontend
+### Frontend
 in kebab - `/celebrities-list`
 
 ### API
