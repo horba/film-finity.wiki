@@ -51,7 +51,7 @@ So, simple rules for js:
 * name of component's classes with prefix in upper CamelCase - `FfFilmCard`, `FFCelebrities`
 * name of views's classes without prefix, but with View in the end of name in upper CamelCase - `CelebritiesView`
 * name of layouts's classes without prefix, but with Layout in the end of name in upper CamelCase - `MenuLayout`
-* component's variables, methods etc - in lower camelCase - `isValid`, `onInput` etc
+* variables, methods etc - in lower camelCase - `isValid`, `onInput` etc
 
 About Components Namings (Tags)
 * name property of component (future tag of component) - in kebab-case - so `<ff-film-card/>`
